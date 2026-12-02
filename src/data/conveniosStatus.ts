@@ -4,7 +4,7 @@
 //  'ativo'        → a rota volta a mostrar a LP COMPLETA (arquivos *LP.tsx, preservados) e o /links libera o link
 //
 // Só mudar para 'ativo' com CONFIRMAÇÃO FORMAL do credenciamento. Ao ativar:
-//  1. revisar os textos da LP (especialidades realmente liberadas; IPASGO começa só com Terapia Ocupacional)
+//  1. revisar os textos da LP (especialidades realmente liberadas)
 //  2. adicionar a URL ao public/sitemap.xml e rodar o IndexNow (scripts/indexnow.js)
 //  3. (opcional) chamar a lista de interesse do convênio no CRM: Vendas & Marketing → Interesse em Convênios
 //
@@ -14,6 +14,6 @@ export type ConvenioStatus = 'ativo' | 'em_andamento';
 export const CONVENIOS_STATUS: Record<'baan' | 'geap' | 'ipasgo' | 'bradesco', ConvenioStatus> = {
   baan: 'ativo', // credenciado há meses (confirmado)
   geap: 'ativo', // credenciado; atendimentos a partir de 12/11/2026 (confirmado pelo Kadu em 11/11)
-  ipasgo: 'em_andamento',
+  ipasgo: 'ativo', // credenciado; atendimento liberado em 02/12/2026 (confirmado pelo Kadu)
   bradesco: 'em_andamento',
 };

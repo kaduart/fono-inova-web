@@ -127,7 +127,7 @@ export default function AutismoAnapolis() {
       <QuickAnswer
         question="Onde tratar autismo (TEA) infantil em Anápolis?"
         answer="A Clínica Fono Inova, no bairro Jundiaí, em Anápolis-GO, atende crianças com autismo (TEA) ou com suspeita, com fonoaudiologia, psicologia, terapia ocupacional e psicomotricidade no mesmo plano. Não é preciso ter laudo para começar: a avaliação inicial já orienta a família. O laudo de TEA é feito na consulta com o neuropediatra, que é particular."
-        convenio="Terapias: particular, Base Aérea de Anápolis (BAAN) e GEAP. Consulta com neuropediatra: somente particular."
+        convenio="Terapias: particular, Base Aérea de Anápolis (BAAN), GEAP e IPASGO. Consulta com neuropediatra: somente particular."
       />
 
 
