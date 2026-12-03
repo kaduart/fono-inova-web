@@ -2,7 +2,7 @@ import type { FAQItem } from './seoStructures';
 
 // FAQ visível + dados estruturados (via FAQSection). Perguntas baseadas em buscas reais (AnswerThePublic/Google, out/2026).
 // Regras de verdade: sessão 40 min; avaliação 1 h (anamnese com os pais, criança não precisa estar presente);
-// laudo de autismo/TDAH somente pelo neuropediatra; convênios BAAN e GEAP + particular com recibo (não Unimed/IPASGO); sem números não confirmados.
+// laudo de autismo/TDAH somente pelo neuropediatra; convênios BAAN, GEAP e IPASGO + particular com recibo (não Unimed); neuro só particular; sem números não confirmados.
 
 export const faqAutismo: FAQItem[] = [
   {
@@ -38,7 +38,7 @@ export const faqAutismo: FAQItem[] = [
   {
     question: 'Atende pela Unimed ou outro plano de saúde?',
     answer:
-      'Não atendemos pela Unimed nem pelo IPASGO. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP, e no particular. No particular, emitimos o recibo para você solicitar reembolso ao seu plano, conforme as regras dele. Para confirmar a cobertura do seu caso, chame no WhatsApp.',
+      'Não atendemos pela Unimed. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO, e no particular. No particular, emitimos o recibo para você solicitar reembolso ao seu plano, conforme as regras dele. Para confirmar a cobertura do seu caso, chame no WhatsApp.',
   },
 ];
 
@@ -154,7 +154,7 @@ export const faqNeuropediatria: FAQItem[] = [
   {
     question: 'O neuropediatra atende pela Unimed ou outro plano de saúde?',
     answer:
-      'A consulta com neuropediatra é particular, com recibo para você solicitar reembolso ao seu plano, conforme as regras dele. Não atendemos pela Unimed nem pelo IPASGO.',
+      'A consulta com neuropediatra é particular, com recibo para você solicitar reembolso ao seu plano, conforme as regras dele. A consulta com neuropediatra não é coberta pelos convênios (BAAN, GEAP ou IPASGO) e não atendemos pela Unimed.',
   },
   {
     question: 'Qual a diferença entre neuropediatra e neuropsicólogo?',
@@ -211,7 +211,7 @@ export const faqPsicopedagogia: FAQItem[] = [
   {
     question: 'Atende pela Unimed ou outro plano de saúde?',
     answer:
-      'Não atendemos pela Unimed nem pelo IPASGO. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP, e no particular. No particular, emitimos o recibo para você solicitar reembolso ao seu plano, conforme as regras dele. Para confirmar a cobertura do seu caso, chame no WhatsApp.',
+      'Não atendemos pela Unimed. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO, e no particular. No particular, emitimos o recibo para você solicitar reembolso ao seu plano, conforme as regras dele. Para confirmar a cobertura do seu caso, chame no WhatsApp.',
   },
   {
     question: 'Quanto tempo dura o acompanhamento psicopedagógico?',
@@ -273,7 +273,7 @@ export const faqFalaTardia: FAQItem[] = [
 ];
 
 const PLANOS_TERAPIAS =
-  'Atendemos no particular, com recibo para você pedir reembolso ao seu plano conforme as regras dele, e pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP. Não atendemos Unimed nem IPASGO. Para confirmar a cobertura do seu caso, chame no WhatsApp (62) 99201-3573.';
+  'Atendemos no particular, com recibo para você pedir reembolso ao seu plano conforme as regras dele, e pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO. Não atendemos Unimed. Para confirmar a cobertura do seu caso, chame no WhatsApp (62) 99201-3573.';
 
 export const faqTerapiaOcupacional: FAQItem[] = [
   {

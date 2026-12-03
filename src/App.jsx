@@ -177,8 +177,7 @@ function App() {
           <Route path="/avaliacao-neuropsicologica-anapolis" element={<AvaliacaoNeuropsicologicaAnapolis />} />
           <Route path="/convenio-base-aerea-anapolis" element={<BaseAereaAnapolis />} />
           <Route path="/convenio-geap-anapolis" element={<GeapAnapolis />} />
-          {/* IPASGO: credenciamento ainda não confirmado (previsão ~20 dias, checado em 2026-09-14).
-              Rota existe mas fica fora do sitemap e sem link no /links até a confirmação. */}
+          {/* IPASGO: credenciado, atendimento liberado em 02/12/2026 (CONVENIOS_STATUS.ipasgo = 'ativo'). */}
           <Route path="/convenio-ipasgo-anapolis" element={<IpasgoAnapolis />} />
           <Route path="/convenio-bradesco-saude-anapolis" element={<BradescoSaudeAnapolis />} />
           <Route path="/convenio-bradesco-anapolis" element={<RedirectKeepQuery to="/convenio-bradesco-saude-anapolis" />} />

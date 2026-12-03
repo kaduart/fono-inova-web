@@ -1,7 +1,6 @@
-// ⛔ LP COMPLETA DO IPASGO — PRESERVADA, hoje NÃO é exibida (ver src/data/conveniosStatus.ts).
-// Enquanto o credenciamento está em andamento, /convenio-ipasgo-anapolis mostra a página de interesse.
-// Antes de ativar: confirmação formal do credenciamento + revisar os textos abaixo (especialidades realmente liberadas,
-// IPASGO começa SOMENTE com Terapia Ocupacional — este texto ainda cita 4 especialidades) e o aviso de elegibilidade/autorização.
+// LP do convênio IPASGO — ATIVA desde 02/12/2026 (CONVENIOS_STATUS.ipasgo = 'ativo').
+// Especialidades cobertas (Kadu, 02/12): fonoaudiologia, psicologia infantil, terapia ocupacional e fisioterapia.
+// Neuropediatra NUNCA pelo convênio (só particular).
 import TypewriterText from '../components/TypewriterText';
 import {
   Accessibility,

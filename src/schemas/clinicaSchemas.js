@@ -41,10 +41,10 @@ export const schemaBaseLocalBusiness = {
     "name": "Clínica Fono Inova",
     // Nunca incluir "Clínica Inova": é outra empresa.
     "alternateName": ["Fono Inova", "Clínica Fono Inova Anápolis"],
-    "description": "Clínica multidisciplinar infantil em Anápolis-GO, no bairro Jundiaí: fonoaudiologia, psicologia, terapia ocupacional, fisioterapia, psicopedagogia, psicomotricidade, musicoterapia, avaliação neuropsicológica, teste da linguinha e neuropediatria (particular). Atende particular e convênios Base Aérea de Anápolis (BAAN) e GEAP.",
+    "description": "Clínica multidisciplinar infantil em Anápolis-GO, no bairro Jundiaí: fonoaudiologia, psicologia, terapia ocupacional, fisioterapia, psicopedagogia, psicomotricidade, musicoterapia, avaliação neuropsicológica, teste da linguinha e neuropediatria (particular). Atende particular e convênios Base Aérea de Anápolis (BAAN), GEAP e IPASGO.",
     "isAcceptingNewPatients": true,
     "currenciesAccepted": "BRL",
-    "paymentAccepted": "Particular, convênio Base Aérea de Anápolis (BAAN), convênio GEAP",
+    "paymentAccepted": "Particular, convênio Base Aérea de Anápolis (BAAN), convênio GEAP, convênio IPASGO",
     "hasMap": "https://www.google.com/maps?cid=4885146379272428062",
     "knowsAbout": [
         "Atraso na fala infantil",
@@ -481,7 +481,7 @@ export const schemaFAQTO = {
             "name": "Qual o valor da sessão de terapia ocupacional no Jundiaí?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Na Fono Inova no bairro Jundiaí, oferecemos valores acessíveis. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP, e no particular, com recibo para reembolso. Entre em contato pelo WhatsApp para valores atualizados."
+                "text": "Na Fono Inova no bairro Jundiaí, oferecemos valores acessíveis. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO, e no particular, com recibo para reembolso. Entre em contato pelo WhatsApp para valores atualizados."
             }
         }
     ]
@@ -1157,7 +1157,7 @@ export const schemaFAQBaseAereaAnapolis = {
             "name": "Quais especialidades são atendidas pelo convênio da Base Aérea em Anápolis?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
+                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. A consulta com neuropediatra é somente particular. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
             }
         }
     ]
@@ -1216,7 +1216,7 @@ export const schemaFAQIpasgoAnapolis = {
             "name": "Quais especialidades são atendidas pelo convênio IPASGO em Anápolis?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
+                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. A consulta com neuropediatra é somente particular. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
             }
         }
     ]
@@ -1255,7 +1255,7 @@ export const schemaFAQGeapAnapolis = {
             "name": "Quais especialidades são atendidas pelo convênio GEAP em Anápolis?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
+                "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. A consulta com neuropediatra é somente particular. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
             }
         }
     ]

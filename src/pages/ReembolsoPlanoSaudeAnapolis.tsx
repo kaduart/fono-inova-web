@@ -42,14 +42,14 @@ const ask = [
 const faqs = [
   {
     q: 'A Fono Inova atende pelo meu plano de saúde?',
-    a: 'Hoje atendemos de forma particular e pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP. Para os demais planos, o atendimento é particular e você pode solicitar reembolso ao seu plano, conforme o contrato.',
+    a: 'Hoje atendemos de forma particular e pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO. Para os demais planos, o atendimento é particular e você pode solicitar reembolso ao seu plano, conforme o contrato.',
   },
   {
     q: 'A clínica garante o reembolso?',
     a: 'Não. O reembolso é uma decisão do plano de saúde e depende do contrato, da especialidade e dos documentos apresentados. A clínica emite o recibo do atendimento.',
   },
   {
-    q: 'Funciona com Unimed, IPASGO ou outros planos?',
+    q: 'Funciona com Unimed ou outros planos?',
     a: 'A possibilidade de reembolso é definida pelo seu plano. Consulte a operadora sobre as regras de reembolso de consultas e terapias do seu contrato. Se quiser, nossa equipe explica quais informações o recibo traz.',
   },
   {
