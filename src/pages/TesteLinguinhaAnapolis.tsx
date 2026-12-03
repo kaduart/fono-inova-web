@@ -321,7 +321,7 @@ const TesteLinguinhaAnapolis = () => {
       <QuickAnswer
         question="Onde fazer o teste da linguinha em Anápolis?"
         answer="Na Clínica Fono Inova, no bairro Jundiaí, em Anápolis-GO, a fonoaudióloga faz o teste da linguinha (avaliação do freio lingual) em recém-nascidos e bebês. A avaliação é rápida e indolor, observa a mobilidade da língua e o efeito na mamada, e a família sai com a orientação do que fazer."
-        convenio="Particular e convênios da Base Aérea de Anápolis (BAAN) e GEAP. Confirme a cobertura pelo WhatsApp. Não atendemos Unimed nem IPASGO."
+        convenio="Particular e convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO. Confirme a cobertura pelo WhatsApp. Não atendemos Unimed."
         extra={[{ label: 'Importante', value: 'Não fazemos teste da orelhinha nem audiometria.', icon: 'aviso' }]}
       />
 

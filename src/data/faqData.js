@@ -19,7 +19,7 @@ export const faqItems = [
     },
     {
         pergunta: 'A clínica atende por convênio?',
-        resposta: 'Sim. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN) e GEAP, e também de forma particular, com recibo para reembolso. Não atendemos Unimed nem IPASGO. Para outras opções, fale com a nossa equipe pelo WhatsApp e confirme a disponibilidade antes de agendar.'
+        resposta: 'Sim. Atendemos pelos convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO, e também de forma particular, com recibo para reembolso. Não atendemos Unimed. Para outras opções, fale com a nossa equipe pelo WhatsApp e confirme a disponibilidade antes de agendar.'
     },
     {
         pergunta: 'Quais são os valores das consultas e avaliações?',

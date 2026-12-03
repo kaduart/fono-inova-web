@@ -235,7 +235,7 @@ const FonoaudiologiaAnapolis = () => {
       <QuickAnswer
         question="Onde encontrar fonoaudióloga infantil em Anápolis?"
         answer="A Clínica Fono Inova, no bairro Jundiaí, é uma clínica de fonoaudiologia infantil em Anápolis-GO que atende atraso na fala, autismo (TEA), gagueira, trocas de sons e o teste da linguinha. O primeiro passo é uma avaliação com a família, que mostra se a criança precisa de terapia e com que frequência. Não é preciso encaminhamento médico."
-        convenio="Particular e convênios da Base Aérea de Anápolis (BAAN) e GEAP. Confirme a cobertura pelo WhatsApp. Não atendemos Unimed nem IPASGO."
+        convenio="Particular e convênios da Base Aérea de Anápolis (BAAN), GEAP e IPASGO. Confirme a cobertura pelo WhatsApp. Não atendemos Unimed."
       />
 
 
