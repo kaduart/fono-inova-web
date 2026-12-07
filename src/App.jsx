@@ -40,6 +40,7 @@ const NeuropediatriaPage = lazy(() => import('./pages/NeuropediatriaPage'));
 // Import das NOVAS páginas de especialidade SEO Local (dominar Anápolis)
 const FonoaudiologiaAnapolis = lazy(() => import('./pages/FonoaudiologiaAnapolis'));
 const PsicologiaInfantilAnapolis = lazy(() => import('./pages/PsicologiaInfantilAnapolis'));
+const PsicologiaInfantilTeste = lazy(() => import('./pages/PsicologiaInfantilTeste'));
 const TerapiaOcupacionalAnapolis = lazy(() => import('./pages/TerapiaOcupacionalAnapolis'));
 const PsicomotricidadeAnapolis = lazy(() => import('./pages/PsicomotricidadeAnapolis'));
 const TesteLinguinhaAnapolis = lazy(() => import('./pages/TesteLinguinhaAnapolis'));
@@ -168,6 +169,7 @@ function App() {
           <Route path="/avaliacao-fonoaudiologica" element={<Navigate to="/fonoaudiologia-anapolis" replace />} />
           <Route path="/atraso-de-fala-infantil" element={<Navigate to="/fonoaudiologia-anapolis" replace />} />
           <Route path="/psicologia-infantil-anapolis" element={<PsicologiaInfantilAnapolis />} />
+          <Route path="/psicologia-infantil-anapolis-teste" element={<PsicologiaInfantilTeste />} />
           <Route path="/psicologo-infantil-anapolis" element={<Navigate to="/psicologia-infantil-anapolis" replace />} />
           <Route path="/psicologa-infantil-anapolis" element={<Navigate to="/psicologia-infantil-anapolis" replace />} />
           <Route path="/consulta-psicologo-infantil" element={<Navigate to="/psicologia-infantil-anapolis" replace />} />
