@@ -183,7 +183,7 @@ function Home() {
       <div className="fixed bottom-32 right-4 z-50">
         <button
           onClick={handleOpenAccessibility}
-          className="p-3 bg-primary text-white rounded-full shadow-lg hover:bg-primary/90 transition-all duration-300 hover:scale-110 flex items-center justify-center"
+          className="p-3 bg-primary text-white rounded-full shadow-sm hover:bg-primary/90 transition-colors duration-150 flex items-center justify-center"
           aria-label="Configurações de acessibilidade"
         >
           <Accessibility className="h-6 w-6" />
@@ -199,11 +199,11 @@ function Home() {
       />
 
       {/* ==================== HERO SECTION - FOCADA EM DOR ==================== */}
-      <section className="pilot-hero relative pt-24 pb-14 md:pt-28 md:pb-16 lg:pt-28 lg:pb-20 overflow-hidden">
+      <section className="pilot-hero home-hero relative pt-24 pb-14 md:pt-28 md:pb-16 lg:pt-28 lg:pb-20 overflow-hidden">
         <div className="relative w-full max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.06fr)_minmax(0,0.94fr)] gap-10 md:gap-12 lg:gap-14 xl:gap-16 items-start">
+          <div className="home-hero-grid grid grid-cols-1 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] gap-10 md:gap-12 lg:gap-14 xl:gap-16 items-center">
             {/* Text Content */}
-            <div className="order-1 min-w-0 space-y-5 lg:space-y-6 max-w-[42rem] lg:pt-3">
+            <div className="home-hero-copy order-1 min-w-0 space-y-5 lg:space-y-6 max-w-[42rem] lg:pt-3">
               {/* Badge institucional */}
               <div className="inline-flex items-center gap-2 border-l border-brand-primary pl-3 py-1">
                 <Award className="w-4 h-4 text-brand-primary-dark" />
@@ -213,7 +213,7 @@ function Home() {
               </div>
 
               {/* 🔗 INTERNAL LINKING - SEO Boost (navegação semântica) */}
-              <nav className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-slate-500">
+              <nav aria-label="Tratamentos relacionados" className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-slate-500">
                 <span>Tratamentos:</span>
                 <Link to="/fala-tardia-anapolis" className="text-brand-primary-dark hover:underline">fala tardia</Link>
                 <span>•</span>
@@ -225,7 +225,7 @@ function Home() {
               </nav>
 
               {/* H1 INSTITUCIONAL - Natural e forte */}
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-poppins text-slate-950 leading-[1.05] tracking-[-0.03em] max-w-[13ch] xl:max-w-none">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold font-poppins text-slate-950 leading-[1.05] tracking-[-0.03em] max-w-[13ch] xl:max-w-none">
                 <span className="text-brand-primary-dark xl:whitespace-nowrap">Clínica Fono Inova</span>
                 <span className="block text-2xl md:text-3xl lg:text-4xl text-slate-700 font-medium tracking-[-0.02em] mt-2">
                   em Anápolis
@@ -233,16 +233,16 @@ function Home() {
               </h1>
 
               {/* H2 - Especialidades (SEO) */}
-              <h2 className="text-lg md:text-xl lg:text-2xl text-slate-700 font-semibold leading-snug max-w-[38ch]">
+              <p className="text-lg md:text-xl lg:text-2xl text-slate-700 font-medium leading-snug max-w-[38ch]">
                 <TypewriterText text="Especialistas em fonoaudiologia, psicologia infantil e desenvolvimento infantil" />
-              </h2>
+              </p>
 
               {/* H2 de DOR - Conversão + SEO weight */}
-              <h2 className="text-base md:text-lg text-slate-700 font-semibold leading-relaxed max-w-[52ch]">
+              <p className="text-base md:text-lg text-slate-700 font-medium leading-relaxed max-w-[52ch]">
                 Seu filho tem <span className="text-brand-primary-dark">dificuldade para falar</span>,{" "}
                 <span className="text-brand-primary-dark">atraso na fala</span> ou{" "}
                 <span className="text-brand-primary-dark">suspeita de autismo</span>?
-              </h2>
+              </p>
 
               {/* Descrição institucional - marca primeiro (entity reinforcement) */}
               <p className="text-base md:text-lg text-slate-600 leading-relaxed max-w-[58ch]">
@@ -290,11 +290,6 @@ function Home() {
               </div>
 
               {/* Prova social */}
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Star className="w-4 h-4 text-brand-primary-dark" />
-                <span>5.0 no Google • +500 famílias atendidas</span>
-              </div>
-
               {/* Endereço para SEO local */}
               <div className="flex items-center gap-2 text-sm font-medium text-slate-600">
                 <MapPin className="w-4 h-4 text-brand-primary-dark" />
@@ -314,20 +309,20 @@ function Home() {
             </div>
 
             {/* Image Section */}
-            <div className="order-2 min-w-0 relative w-full max-w-[38rem] mx-auto lg:max-w-none lg:pt-10">
-              <div className="relative pr-3 pb-3 md:pr-4 md:pb-4">
+            <div className="home-hero-visual order-2 min-w-0 relative w-full max-w-[38rem] mx-auto lg:max-w-none">
+              <div className="home-hero-frame relative pr-3 pb-3 md:pr-4 md:pb-4">
                 {/* Imagem principal */}
-                <div className="relative z-10 w-full h-72 sm:h-96 md:h-[460px] lg:h-[500px] rounded-3xl overflow-hidden shadow-[0_24px_70px_rgba(15,23,42,0.14)]">
+                <div className="home-hero-photo relative z-10 w-full h-72 sm:h-96 md:h-[460px] lg:h-[500px] rounded-2xl overflow-hidden shadow-[0_8px_24px_rgba(23,42,36,0.12)]">
                   <ImageCarousel
                     typeImages="nichos"
                     onImageClick={() => trackButtonClick('Hero Image Click')}
                   />
                 </div>
 
-                <div className="absolute right-0 bottom-0 w-[58%] h-[42%] bg-brand-primary rounded-3xl opacity-20" aria-hidden="true" />
+                <div className="home-hero-accent absolute right-0 bottom-0 w-[58%] h-[42%] bg-brand-primary rounded-2xl opacity-10" aria-hidden="true" />
 
                 {/* Card flutuante - apenas um */}
-                <div className="absolute z-20 bottom-8 -left-3 md:-left-6 bg-brand-primary-dark text-white rounded-2xl px-4 py-3 shadow-lg">
+                <div className="absolute z-20 bottom-8 left-3 md:left-6 bg-brand-primary-dark text-white rounded-xl px-4 py-3 shadow-md">
                   <div className="flex items-center gap-2">
                     <Star className="w-4 h-4" />
                     <span className="font-bold">5.0</span>
@@ -341,7 +336,7 @@ function Home() {
       </section>
 
       {/* ==================== SEÇÃO DE IDENTIFICAÇÃO - DORES ==================== */}
-      <section id="identificacao" className="py-24 bg-white">
+      <section id="identificacao" className="home-section py-20 md:py-24 bg-white">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-16">
             <span className="mb-3 inline-block text-sm font-semibold text-primary">Encontre o Atendimento Ideal</span>
@@ -404,7 +399,7 @@ function Home() {
       </section>
 
       {/* ==================== PROVA SOCIAL - DEPOIMENTOS ==================== */}
-      <section id="testimonials" className="py-24 bg-[#f6f9f8]">
+      <section id="testimonials" className="home-section py-20 md:py-24 bg-[#f6f8f5]">
         <div className="container mx-auto px-4 lg:px-8">
           {/* Estatísticas */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16 max-w-4xl mx-auto">
@@ -439,7 +434,7 @@ function Home() {
             <GoogleReviews count={3} offset={13} title="" />
 
             {/* CTA após prova social */}
-            <div className="bg-[#0f5c4b] rounded-3xl p-8 md:p-12 text-center text-white">
+            <div className="bg-[#104d48] rounded-2xl p-8 md:p-12 text-center text-white">
               <h3 className="text-2xl md:text-3xl font-bold mb-4">
                 Conheça a Fono Inova de perto
               </h3>
@@ -459,7 +454,7 @@ function Home() {
       </section>
 
       {/* ==================== COMO FUNCIONA - 3 PASSOS ==================== */}
-      <section className="py-24 bg-white">
+      <section className="home-section py-20 md:py-24 bg-white">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-16">
             <span className="mb-3 inline-block text-sm font-semibold text-primary">Processo Simples</span>
@@ -483,7 +478,7 @@ function Home() {
 
                   <div className="relative inline-flex items-center justify-center w-32 h-32 mb-6">
                     <div className="absolute inset-0 bg-primary/10 rounded-full" />
-                    <div className="relative w-24 h-24 bg-[#0f5c4b] rounded-full flex items-center justify-center shadow-lg motion-safe:group-hover:scale-105 transition-transform duration-300">
+                    <div className="relative w-24 h-24 bg-[#104d48] rounded-full flex items-center justify-center">
                       <span className="text-3xl font-bold text-white">{step.number}</span>
                     </div>
                     <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg border-2 border-primary/10">
@@ -516,7 +511,7 @@ function Home() {
       </section>
 
       {/* ==================== ESPECIALIDADES EM ANÁPOLIS - SEO LOCAL ==================== */}
-      <section id="services" className="py-12 md:py-16 bg-[#f6f9f8]">
+      <section id="services" className="home-section py-16 md:py-20 bg-[#f6f8f5]">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-8 md:mb-10">
             <span className="mb-3 inline-block text-sm font-semibold text-primary">Atendimento em Anápolis</span>
@@ -535,19 +530,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Fonoaudiologia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-primary/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async" 
                     src="/images/fonoaudiologia/fono1.jpg" 
                     alt="Fonoaudiologia Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-primary transition-colors text-sm">Fonoaudiologia</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Fonoaudiologia</h3>
                   <p className="text-xs text-slate-500 mt-1">Avaliação e desenvolvimento da fala infantil</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -559,19 +554,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Psicologia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-secondary/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/psicologia/psico2.jpg"
                     alt="Psicologia Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
                   <h3 className="font-semibold text-slate-800 group-hover:text-secondary transition-colors text-sm">Psicologia Infantil</h3>
                   <p className="text-xs text-slate-500 mt-1">Apoio emocional e desenvolvimento cognitivo</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -583,19 +578,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - TO')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-accent/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/terapia-ocupacional/to1.jpg"
                     alt="Terapia Ocupacional em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
                   <h3 className="font-semibold text-slate-800 group-hover:text-accent transition-colors text-sm">Terapia Ocupacional</h3>
                   <p className="text-xs text-slate-500 mt-1">Autonomia e coordenação motora</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -607,19 +602,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Psicomotricidade')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-pink-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/psicomotricidade-hero.png"
                     alt="Psicomotricidade Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-pink-500 transition-colors text-sm">Psicomotricidade</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Psicomotricidade</h3>
                   <p className="text-xs text-slate-500 mt-1">Equilíbrio e consciência corporal</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -631,19 +626,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Teste Linguinha')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-purple-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/freio-lingual/mae-bb.webp"
                     alt="Teste da Linguinha em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-purple-500 transition-colors text-sm">Teste da Linguinha</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Teste da Linguinha</h3>
                   <p className="text-xs text-slate-500 mt-1">Diagnóstico precoce do freio lingual</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -655,19 +650,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Fisioterapia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-cyan-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async" 
                     src="/images/fisioterapia/fisio2.jpg" 
                     alt="Fisioterapia Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-cyan-500 transition-colors text-sm">Fisioterapia Infantil</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Fisioterapia Infantil</h3>
                   <p className="text-xs text-slate-500 mt-1">Reabilitação e estimulação motora</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -679,19 +674,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Neuropsicologia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-teal-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async" 
                     src="/images/neuropsicologia/aval-neuro-2.jpeg" 
                     alt="Avaliação Neuropsicológica em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
                   <h3 className="font-semibold text-slate-800 group-hover:text-teal-500 transition-colors text-sm">Avaliação Neuropsicológica</h3>
                   <p className="text-xs text-slate-500 mt-1">Diagnóstico TDAH, TEA e aprendizagem</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -703,19 +698,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Neuropediatria')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-blue-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async" 
                     src="/images/neuropsicologia/neuro.webp" 
                     alt="Neuropediatra em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-blue-500 transition-colors text-sm">Neuropediatria</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Neuropediatria</h3>
                   <p className="text-xs text-slate-500 mt-1">Avaliação médica do desenvolvimento infantil</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar consulta 💚
+                    Agendar consulta
                   </button>
                 </div>
               </div>
@@ -727,19 +722,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Fala Tardia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-primary/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/fala-tardia/fala-tardia-1.jpeg"
                     alt="Fala Tardia Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-primary transition-colors text-sm">Fala Tardia</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Fala Tardia</h3>
                   <p className="text-xs text-slate-500 mt-1">Fonoterapia para atraso na fala de 2 a 5 anos</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -751,19 +746,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Autismo')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-purple-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/tea/tea-fantochy.jpeg"
                     alt="Avaliação de Autismo (TEA) em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-purple-500 transition-colors text-sm">Suspeita de Autismo</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Suspeita de Autismo</h3>
                   <p className="text-xs text-slate-500 mt-1">Avaliação multidisciplinar completa para TEA</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -775,19 +770,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Dificuldade Escolar')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-blue-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/dificuldade-escolar/dificuldade-escolar-2.jpeg"
                     alt="Avaliação de Dificuldade Escolar em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-blue-500 transition-colors text-sm">Dificuldade na Escola</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Dificuldade na Escola</h3>
                   <p className="text-xs text-slate-500 mt-1">Avaliação neuropsicológica para TDAH e aprendizagem</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -799,19 +794,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Dislexia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-amber-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/dificuldade-escolar/dificuldade-escolar-1.jpeg"
                     alt="Dislexia e Dificuldades de Aprendizagem em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-amber-500 transition-colors text-sm">Aprendizagem</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Aprendizagem</h3>
                   <p className="text-xs text-slate-500 mt-1">Dislexia, discalculia e intervenção personalizada</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -823,19 +818,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Psicopedagogia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-amber-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/psicopedagoga/psicopedagoga.webp"
                     alt="Psicopedagogia em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-amber-500 transition-colors text-sm">Psicopedagogia</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Psicopedagogia</h3>
                   <p className="text-xs text-slate-500 mt-1">Estratégias para o sucesso escolar e emocional</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -847,19 +842,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Musicoterapia')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-indigo-400/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/musicoterapia-hero.png"
                     alt="Musicoterapia Infantil em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-indigo-500 transition-colors text-sm">Musicoterapia</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Musicoterapia</h3>
                   <p className="text-xs text-slate-500 mt-1">Comunicação e regulação emocional através da música</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -871,19 +866,19 @@ function Home() {
               onClick={() => trackButtonClick('Especialidade Card - Voz Adulto')}
               className="group"
             >
-              <div className="bg-white rounded-xl border border-slate-200 hover:border-primary/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden">
                   <img loading="lazy" decoding="async"
                     src="/images/adulto-voz/adulto-voz-1.jpeg"
                     alt="Fonoaudiologia para Adultos em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-primary transition-colors text-sm">Voz Profissional</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Voz Profissional</h3>
                   <p className="text-xs text-slate-500 mt-1">Disfonia e fadiga vocal para professores e profissionais</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-100 text-green-700 rounded-full text-xs font-semibold hover:bg-green-200 transition-colors">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -900,20 +895,20 @@ function Home() {
                   Principal
                 </span>
               </div>
-              <div className="bg-primary/5 rounded-xl border-2 border-primary/30 hover:border-primary hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full flex flex-col">
+              <div className="home-service-card bg-white rounded-xl border border-slate-200 overflow-hidden h-full flex flex-col">
                 <div className="h-24 overflow-hidden relative">
                   <img loading="lazy" decoding="async" 
                     src="/images/fono-inova-4.webp" 
                     alt="Avaliação Multidisciplinar em Anápolis"
-                    className="w-full h-full object-cover group-transition-transform duration-500 group-hover:scale-105"
+                    className="home-service-image"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
                 </div>
                 <div className="p-3 text-center flex flex-col flex-grow">
-                  <h3 className="font-semibold text-slate-800 group-hover:text-primary transition-colors text-sm">Avaliação Multidisciplinar</h3>
+                  <h3 className="font-semibold text-slate-800 text-sm">Avaliação Multidisciplinar</h3>
                   <p className="text-xs text-slate-500 mt-1">Todas as especialidades em um lugar</p>
                   <button className="mt-auto pt-2 px-3 py-1.5 bg-green-700 text-white rounded-full text-xs font-semibold hover:bg-green-800 transition-colors shadow-md">
-                    Agendar avaliação 💚
+                    Agendar avaliação
                   </button>
                 </div>
               </div>
@@ -931,12 +926,12 @@ function Home() {
       </section>
 
       {/* ==================== SOBRE A CLÍNICA ==================== */}
-      <section id="about" className="py-24 bg-white">
+      <section id="about" className="home-section py-20 md:py-24 bg-white">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center max-w-6xl mx-auto">
             {/* Imagem */}
             <div className="relative">
-              <div className="w-full h-[22rem] sm:h-[26rem] md:h-[460px] rounded-3xl overflow-hidden shadow-[0_24px_60px_rgba(15,23,42,0.16)]">
+              <div className="w-full h-[22rem] sm:h-[26rem] md:h-[460px] rounded-2xl overflow-hidden shadow-[0_8px_24px_rgba(23,42,36,0.12)]">
                 <ImageCarousel
                   typeImages="clinica"
                   onImageClick={() => trackButtonClick('Clinic Image Click')}
@@ -987,7 +982,7 @@ function Home() {
       </section>
 
       {/* ==================== BLOG/ARTIGOS ==================== */}
-      <section id="blog" className="py-24 bg-slate-50">
+      <section id="blog" className="home-section py-20 md:py-24 bg-[#f6f8f5]">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-16">
             <span className="mb-3 inline-block text-sm font-semibold text-primary">Conteúdo Exclusivo</span>
@@ -1022,7 +1017,7 @@ function Home() {
       </section>
 
       {/* ==================== FAQ ==================== */}
-      <section className="py-16 bg-white">
+      <section className="home-section py-16 md:py-20 bg-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-3xl font-bold mb-4 text-slate-900">
             Perguntas Frequentes
@@ -1040,18 +1035,18 @@ function Home() {
       </section>
 
       {/* ==================== CTA FINAL - URGÊNCIA ==================== */}
-      <section className="py-24 bg-gradient-to-br from-slate-900 via-slate-800 to-primary">
+      <section className="home-final-cta home-section py-20 md:py-24 text-white">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             {/* Badge de urgência - mais real */}
-            <div className="inline-flex items-center gap-2 bg-orange-500 text-white px-4 py-2 rounded-full mb-8 animate-pulse">
+            <div className="inline-flex items-center gap-2 border-b border-white/25 pb-3 mb-8 text-white/85">
               <Clock className="w-5 h-5" />
               <span className="font-semibold">Últimos horários disponíveis para avaliação</span>
             </div>
 
-            <h2 className="text-3xl md:text-5xl font-bold font-poppins mb-6 text-white">
+            <h2 className="text-3xl md:text-5xl font-semibold font-poppins mb-6 text-white">
               Quanto antes começar,{" "}
-              <span className="text-green-400 relative inline-block after:content-[''] after:absolute after:bottom-1 after:left-0 after:w-full after:h-2 after:bg-green-400/30 after:rounded-full">mais rápido seu filho evolui</span>
+              <span className="text-[#c6e3d7]">mais rápido seu filho evolui</span>
             </h2>
 
             <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto">
@@ -1067,7 +1062,7 @@ function Home() {
                 "Atendimento em horário marcado",
               ].map((benefit, index) => (
                 <div key={index} className="flex items-center justify-center gap-2 text-white/90">
-                  <CheckCircle2 className="w-5 h-5 text-green-400" />
+                  <CheckCircle2 className="w-5 h-5 text-[#c6e3d7]" />
                   <span>{benefit}</span>
                 </div>
               ))}
@@ -1079,7 +1074,7 @@ function Home() {
                 trackFormSubmission(true);
                 trackButtonClick('WhatsApp CTA Final - Urgência');
               }}
-              className="bg-green-700 hover:bg-green-800 text-white px-12 py-6 rounded-2xl font-bold text-xl shadow-2xl transition-all duration-300 motion-safe:hover:-translate-y-0.5 inline-flex items-center gap-3 group"
+              className="bg-white hover:bg-[#edf5f1] text-[#123f38] px-8 py-4 rounded-lg font-semibold text-base transition-colors duration-150 inline-flex items-center gap-3 group"
               message="Oi! Vi o site da Clínica Fono Inova 💚\nÉ para meu filho, pode me orientar?"
             >
               Quero falar com um especialista agora
@@ -1091,7 +1086,7 @@ function Home() {
               <a
                 href="tel:62992013573"
                 onClick={() => trackPhoneCall('(62) 99201-3573')}
-                className="text-white hover:text-green-400 text-lg font-semibold transition-colors"
+                className="text-white hover:text-[#c6e3d7] text-lg font-medium transition-colors"
               >
                 (62) 99201-3573
               </a>
@@ -1106,7 +1101,7 @@ function Home() {
           <div className="max-w-5xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-8">
               {/* Informações */}
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+              <div className="bg-white rounded-xl p-8 border border-slate-200/80">
                 <h3 className="text-2xl font-bold text-slate-900 mb-6">Fale Conosco</h3>
                 
                 <div className="space-y-6">
@@ -1140,8 +1135,8 @@ function Home() {
                   </div>
 
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                      <Mail className="w-6 h-6 text-blue-600" />
+                    <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <Mail className="w-6 h-6 text-primary" />
                     </div>
                     <div>
                       <h4 className="font-semibold text-slate-900">E-mail</h4>
@@ -1167,7 +1162,7 @@ function Home() {
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={() => handleSocialMediaClick(social.label)}
-                          className={`w-12 h-12 bg-gradient-to-r ${social.color} rounded-full flex items-center justify-center text-white hover:scale-110 transition-transform shadow-md`}
+                          className="w-11 h-11 bg-[#edf4f0] rounded-lg flex items-center justify-center text-brand-primary-dark transition-colors hover:bg-[#dcebe4]"
                           aria-label={social.label}
                         >
                           <Icon className="w-6 h-6" />

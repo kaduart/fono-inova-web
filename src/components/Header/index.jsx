@@ -72,11 +72,6 @@ const Header = () => {
                                 aria-hidden="true"
                                 className="brand-logo-motion h-full w-full object-contain" 
                             />
-                            <span className="brand-symbol-signal" aria-hidden="true">
-                                <span className="brand-symbol-wave brand-symbol-wave-1" />
-                                <span className="brand-symbol-wave brand-symbol-wave-2" />
-                                <span className="brand-symbol-wave brand-symbol-wave-3" />
-                            </span>
                         </span>
                         <span className="flex flex-col leading-none">
                             <span className="font-poppins text-[15px] sm:text-base lg:text-xl font-bold tracking-[-0.025em] text-brand-primary-dark whitespace-nowrap">
