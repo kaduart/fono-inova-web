@@ -12,6 +12,8 @@ import {
   Sparkles,
   Star,
 } from 'lucide-react';
+import SEO from '../components/SEO.jsx';
+import { schemaBaseLocalBusiness, schemaPsicologiaAnapolis } from '../schemas/clinicaSchemas.js';
 import './PsicologiaInfantilTeste.css';
 
 const WHATSAPP =
@@ -64,17 +66,61 @@ const duvidas = [
     resposta:
       'Nossa equipe informa disponibilidade, valores e como funciona o atendimento pelo WhatsApp, sem compromisso.',
   },
+  {
+    pergunta: 'Psicólogo infantil em Anápolis pode ajudar com birras e comportamento?',
+    resposta: 'A psicologia infantil pode ajudar a família a compreender mudanças de comportamento, emoções e relações. A orientação considera o contexto da criança e não substitui uma avaliação individual.',
+  },
+  {
+    pergunta: 'A psicologia acompanha crianças com TDAH ou autismo?',
+    resposta: 'A psicologia pode fazer parte do acompanhamento emocional e comportamental. As necessidades de cada criança são compreendidas em conjunto com a família e, quando indicado, com outros profissionais.',
+  },
+  {
+    pergunta: 'Qual a diferença entre psicóloga infantil e neuropediatra?',
+    resposta: 'A psicóloga atua no cuidado psicológico e no comportamento. O neuropediatra é médico e avalia aspectos do desenvolvimento e da saúde neurológica. A equipe pode orientar a família sobre o caminho adequado.',
+  },
+  {
+    pergunta: 'A Clínica Fono Inova atende crianças e adolescentes?',
+    resposta: 'A página de Psicologia Infantil da Fono Inova orienta famílias de crianças e adolescentes em Anápolis. Converse com a equipe para confirmar se o atendimento é adequado à sua necessidade.',
+  },
+  {
+    pergunta: 'Como começar o atendimento de psicologia infantil em Anápolis?',
+    resposta: 'Entre em contato com a equipe pelo WhatsApp. A conversa inicial ajuda a entender a dúvida da família, explicar como funciona o atendimento e informar horários e valores.',
+  },
 ];
 
 export default function PsicologiaInfantilTeste() {
   const [selecionados, setSelecionados] = useState([]);
 
   useEffect(() => {
+    const previousTitle = document.title;
+    const existingRobots = document.querySelector('meta[name="robots"]');
+    const previousRobotsContent = existingRobots?.getAttribute('content');
+    const robots = existingRobots || document.createElement('meta');
+
     document.title = 'Psicologia Infantil em Anápolis | Fono Inova';
+    robots.setAttribute('name', 'robots');
+    robots.setAttribute('content', 'noindex, nofollow');
+    if (!existingRobots) document.head.appendChild(robots);
+
     return () => {
-      document.title = 'Clínica Fono Inova';
+      document.title = previousTitle;
+      if (existingRobots && previousRobotsContent) {
+        existingRobots.setAttribute('content', previousRobotsContent);
+      } else {
+        robots.remove();
+      }
     };
   }, []);
+
+  const schemaFAQ = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: duvidas.map((duvida) => ({
+      '@type': 'Question',
+      name: duvida.pergunta,
+      acceptedAnswer: { '@type': 'Answer', text: duvida.resposta },
+    })),
+  };
 
   function alternarSinal(sinal) {
     setSelecionados((atuais) =>
@@ -91,6 +137,15 @@ export default function PsicologiaInfantilTeste() {
 
   return (
     <main className="psi-test">
+      <SEO
+        title="Psicologia Infantil em Anápolis | Psicólogo e Psicóloga | Fono Inova"
+        description="Psicologia infantil em Anápolis para comportamento, emoções e desenvolvimento. Conheça o atendimento da Clínica Fono Inova no bairro Jundiaí."
+        keywords="psicologia infantil em Anápolis, psicólogo infantil, psicóloga infantil, comportamento infantil, birra, atenção e emoções"
+        image="/images/clinica/real/sala-infantil-psicologia-anapolis.webp"
+        url="https://www.clinicafonoinova.com.br/psicologia-infantil-anapolis"
+        type="website"
+        schema={[schemaBaseLocalBusiness, schemaPsicologiaAnapolis, schemaFAQ]}
+      />
       <header className="psi-header">
         <a className="psi-brand" href="/" aria-label="Fono Inova, página inicial">
           <img src="/images/logos/logo-clinica-fundo-branco.png" alt="Fono Inova" />
@@ -249,6 +304,94 @@ export default function PsicologiaInfantilTeste() {
             <span>Fono Inova <small>Integrar e transformar</small></span>
             <span className="psi-care-mark"><Heart size={18} /></span>
           </div>
+        </div>
+      </section>
+
+      <section className="psi-seo-local" aria-labelledby="psi-seo-local-title">
+        <div className="psi-seo-inner">
+          <span className="psi-kicker">Informação para a família</span>
+          <h2 id="psi-seo-local-title">Psicólogo e psicóloga infantil em Anápolis, no bairro Jundiaí</h2>
+          <p>
+            Se você procura <strong>psicologia infantil em Anápolis</strong>, a Clínica Fono Inova
+            oferece atendimento em uma equipe multidisciplinar. Psicologia, fonoaudiologia,
+            terapia ocupacional e neuropediatria podem conversar entre si quando a situação
+            da criança pede diferentes olhares. A família recebe orientação para entender
+            possibilidades de cuidado sem reduzir a criança a um rótulo.
+          </p>
+          <div className="psi-seo-columns">
+            <article>
+              <h3>O que a psicologia infantil pode ajudar a compreender</h3>
+              <p>
+                Emoções, comportamento e relações mudam ao longo da infância. Uma conversa
+                profissional pode ser útil quando a família percebe birras frequentes,
+                dificuldade para lidar com frustrações, ansiedade, medos, timidez intensa,
+                baixa autoestima, desafios de atenção ou dificuldades de convivência na escola.
+              </p>
+              <p>
+                Mudanças importantes na vida familiar — como separação, luto ou a chegada de
+                um irmão — também podem mobilizar a criança. A avaliação considera idade,
+                história, rotina e contexto, em vez de interpretar um sinal isoladamente.
+              </p>
+            </article>
+            <article>
+              <h3>Como começa o atendimento de psicologia infantil</h3>
+              <p>
+                O primeiro passo é ouvir a família e compreender o motivo da procura. Com essas
+                informações, a psicóloga explica as possibilidades de acompanhamento e combina
+                os próximos passos com os responsáveis. O trabalho pode envolver atividades
+                adequadas à idade e orientação à família, conforme a necessidade identificada.
+              </p>
+              <p>
+                A psicologia não substitui avaliações médicas ou de outras áreas. Quando a
+                história indicar que outro olhar pode ajudar, a equipe conversa com a família
+                sobre encaminhamentos, incluindo neuropediatria ou avaliação neuropsicológica.
+              </p>
+            </article>
+            <article>
+              <h3>Para crianças com diagnóstico e para famílias em busca de orientação</h3>
+              <p>
+                A família pode procurar orientação mesmo sem um diagnóstico. Se a criança já
+                tem diagnóstico de TEA, TDAH ou outra condição, a psicologia pode compor o
+                cuidado emocional e comportamental, em diálogo com os responsáveis e com a
+                equipe envolvida no acompanhamento.
+              </p>
+              <p>
+                A conversa inicial não fecha diagnósticos nem presume uma causa. Ela ajuda a
+                organizar as dúvidas da família e a entender qual pode ser o próximo passo.
+              </p>
+            </article>
+            <article>
+              <h3>Atendimento em Anápolis, no Jundiaí</h3>
+              <p>
+                A Clínica Fono Inova fica na Avenida Minas Gerais, 405, bairro Jundiaí,
+                Anápolis — GO. O atendimento acontece de segunda a sexta, das 8h às 19h,
+                com horário marcado. Pelo WhatsApp, a equipe informa valores, disponibilidade
+                e como funciona a psicologia infantil.
+              </p>
+              <a className="psi-inline-cta" href={WHATSAPP} target="_blank" rel="noreferrer">
+                Consultar horários e valores <ArrowRight size={17} />
+              </a>
+            </article>
+          </div>
+          <div className="psi-seo-note">
+            <ShieldCheck size={18} />
+            <p>Conteúdo informativo: sinais de comportamento não confirmam diagnóstico. A avaliação considera cada criança e sua história.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="psi-related section-wrap" aria-labelledby="psi-related-title">
+        <div className="psi-related-head">
+          <span className="psi-kicker">Cuidado integrado em Anápolis</span>
+          <h2 id="psi-related-title">Outras áreas que podem fazer parte da conversa</h2>
+        </div>
+        <div className="psi-related-grid">
+          <a href="/fonoaudiologia-anapolis"><strong>Fonoaudiologia infantil</strong><span>Fala, linguagem e comunicação</span><ArrowRight size={17} /></a>
+          <a href="/terapia-ocupacional-anapolis"><strong>Terapia ocupacional</strong><span>Autonomia e participação no dia a dia</span><ArrowRight size={17} /></a>
+          <a href="/neuropediatra-anapolis"><strong>Neuropediatria</strong><span>Avaliação médica do desenvolvimento</span><ArrowRight size={17} /></a>
+          <a href="/avaliacao-neuropsicologica-anapolis"><strong>Avaliação neuropsicológica</strong><span>Compreensão de cognição e aprendizagem</span><ArrowRight size={17} /></a>
+          <a href="/autismo-anapolis"><strong>Autismo (TEA)</strong><span>Informações e caminhos de cuidado</span><ArrowRight size={17} /></a>
+          <a href="/tdah-anapolis"><strong>TDAH infantil</strong><span>Conheça a página sobre TDAH</span><ArrowRight size={17} /></a>
         </div>
       </section>
 
