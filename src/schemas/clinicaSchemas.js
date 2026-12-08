@@ -955,6 +955,8 @@ export const schemaNeuropediatriaAnapolis = {
     "description": "Consulta com neuropediatra (neurologista infantil) em Anápolis para atraso no desenvolvimento, suspeita de autismo, TDAH e convulsões, no bairro Jundiaí. Atendimento particular.",
     "url": "https://www.clinicafonoinova.com.br/neuropediatra-anapolis",
     "inLanguage": "pt-BR",
+    "dateModified": "2026-12-08",
+    "lastReviewed": "2026-12-08",
     "isPartOf": { "@id": WEBSITE_ID },
     "specialty": ["Neurologic", "Pediatric"],
     "about": {

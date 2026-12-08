@@ -152,9 +152,9 @@ export const faqNeuropediatria: FAQItem[] = [
       'Na consulta, o neuropediatra avalia o desenvolvimento da criança, indica exames complementares quando necessário e define o acompanhamento. A consulta custa R$ 500.',
   },
   {
-    question: 'O neuropediatra atende pela Unimed ou outro plano de saúde?',
+    question: 'A consulta com neuropediatra é particular?',
     answer:
-      'A consulta com neuropediatra é particular, com recibo para você solicitar reembolso ao seu plano, conforme as regras dele. A consulta com neuropediatra não é coberta pelos convênios (BAAN, GEAP ou IPASGO) e não atendemos pela Unimed.',
+      'Sim. A consulta com neuropediatra é somente particular, com recibo para você pedir reembolso ao seu plano de saúde, conforme as regras dele.',
   },
   {
     question: 'Qual a diferença entre neuropediatra e neuropsicólogo?',

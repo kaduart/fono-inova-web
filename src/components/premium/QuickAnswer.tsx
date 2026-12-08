@@ -20,6 +20,8 @@ type QuickAnswerProps = {
   answer: ReactNode;
   /** Texto da linha de convênio (cada página diz o que vale para ela). */
   convenio: ReactNode;
+  /** Rótulo da linha de convênio. Neuro usa "Pagamento" (neuro é só particular, sem citar convênio). */
+  convenioLabel?: string;
   /** Fatos extras opcionais, mostrados depois dos fixos. */
   extra?: Fato[];
   className?: string;
@@ -27,11 +29,11 @@ type QuickAnswerProps = {
 
 const ICONS = { local: MapPin, horario: Clock, convenio: ShieldCheck, agenda: CalendarCheck, aviso: Info };
 
-const QuickAnswer = ({ question, answer, convenio, extra = [], className = '' }: QuickAnswerProps) => {
+const QuickAnswer = ({ question, answer, convenio, convenioLabel = 'Convênio', extra = [], className = '' }: QuickAnswerProps) => {
   const fatos: Fato[] = [
     { label: 'Onde', value: FATOS_CLINICA.endereco, icon: 'local' },
     { label: 'Horário', value: FATOS_CLINICA.horario, icon: 'horario' },
-    { label: 'Convênio', value: convenio, icon: 'convenio' },
+    { label: convenioLabel, value: convenio, icon: 'convenio' },
     { label: 'Como agendar', value: FATOS_CLINICA.agendamento, icon: 'agenda' },
     ...extra,
   ];

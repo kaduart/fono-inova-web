@@ -6750,7 +6750,7 @@ export const satelliteArticles = [
   {
     id: 201,
     slug: "quando-procurar-neuropediatra-anapolis",
-    title: "Quando Procurar um Neuropediatra em Anápolis? 7 Sinais de Alerta",
+    title: "Quando Procurar um Neuropediatra? 7 Sinais de Alerta na Criança",
     excerpt: "Descubra os principais sinais de que seu filho precisa de uma avaliação com neuropediatra em Anápolis e quando agendar a consulta.",
     category: "Neuropediatria",
     categoryColor: "blue",

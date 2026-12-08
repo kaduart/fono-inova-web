@@ -7,7 +7,6 @@ import TypewriterText from '../components/TypewriterText';
 import SEO from '../components/SEO';
 import { Badge } from '../components/ui/badge';
 import ButtonWhatsApp from '../components/ui/ButtonWhatsapp';
-import { Link } from 'react-router-dom';
 import { schemaBaseLocalBusiness, schemaNeuropediatriaAnapolis } from '../schemas/clinicaSchemas';
 import FAQSection from '../components/FAQSection';
 import { faqNeuropediatria } from '../data/faqPaginas';
@@ -253,6 +252,7 @@ const NeuropediatriaPage = () => {
 
       <QuickAnswer
         question="Onde consultar neuropediatra (neurologista infantil) em Anápolis?"
+        convenioLabel="Pagamento"
         answer="Na Clínica Fono Inova, no bairro Jundiaí, em Anápolis-GO, a consulta com neuropediatra é particular e avalia atraso no desenvolvimento, suspeita de autismo (TEA), TDAH e convulsões. Quando indicado, o neuropediatra emite o laudo de TEA ou TDAH. Não é preciso encaminhamento."
         convenio="Somente particular, com recibo para você pedir reembolso ao seu plano, conforme as regras dele."
       />
@@ -429,6 +429,36 @@ const NeuropediatriaPage = () => {
                 </div>
             </section>
 
+            {/* ==================== COMO SE PREPARAR PARA A CONSULTA ==================== */}
+            <section className="py-16 bg-white" aria-labelledby="preparar-consulta-titulo">
+                <div className="container mx-auto px-4 max-w-3xl">
+                    <h2 id="preparar-consulta-titulo" className="text-2xl md:text-3xl font-bold font-poppins mb-5 text-slate-900">
+                        Como se preparar para a consulta com o neuropediatra
+                    </h2>
+                    <div className="space-y-4 text-slate-700 leading-relaxed">
+                        <p>
+                            A consulta rende mais quando a família chega com a história da criança organizada. Não precisa de nada sofisticado:
+                            o que importa é o médico enxergar como a criança se desenvolveu até aqui e como ela age no dia a dia.
+                        </p>
+                        <ul className="list-disc pl-6 space-y-2">
+                            <li><strong>Caderneta da criança</strong>: peso, vacinas e os marcos de quando sentou, andou e falou as primeiras palavras.</li>
+                            <li><strong>Relatórios da escola ou da creche</strong>: o que a professora observa sobre atenção, comportamento e convivência com os colegas.</li>
+                            <li><strong>Exames e relatórios anteriores</strong>: de outros médicos, da fonoaudiologia, da psicologia ou da terapia ocupacional, se houver.</li>
+                            <li><strong>Vídeos curtos do celular</strong>: crises, movimentos repetitivos, birras ou episódios que talvez não aconteçam no consultório.</li>
+                            <li><strong>Remédios em uso</strong>: nome e dose de tudo o que a criança toma.</li>
+                            <li><strong>Suas dúvidas por escrito</strong>: na hora da consulta é comum esquecer o que mais preocupava.</li>
+                        </ul>
+                        <p>
+                            Depois da consulta, o neuropediatra explica o que observou e define os próximos passos: pode ser só orientação,
+                            pedido de exames, indicação de terapia ou um retorno para acompanhar a evolução. Quando há indicação de fonoaudiologia,
+                            psicologia, terapia ocupacional ou avaliação neuropsicológica, a família faz tudo no mesmo endereço, e a equipe conversa
+                            entre si sobre o plano da criança. Se a consulta envolve suspeita de autismo ou TDAH, veja também
+                            {' '}<Link to="/laudo-autismo-tdah-neuropediatra-anapolis" className="text-blue-700 font-semibold hover:underline">como funciona o laudo com o neuropediatra</Link>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
             {/* ==================== DEPOIMENTOS ÉTICOS ==================== */}
             <section className="py-16 bg-slate-50">
                 <div className="container mx-auto px-4">
@@ -441,7 +471,8 @@ const NeuropediatriaPage = () => {
                         </h2>
                     </div>
 
-                    <GoogleReviews count={3} offset={2} title="" />
+                    {/* offset 18: avaliações gerais da clínica, sem nome de profissional e sem citar outro serviço */}
+                    <GoogleReviews count={3} offset={18} title="" />
                 </div>
             </section>
 
