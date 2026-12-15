@@ -31,7 +31,7 @@ export const faqItems = [
     },
     {
         pergunta: 'A clínica atende crianças com autismo (TEA)?',
-        resposta: 'Sim. Atendemos crianças com TEA ou com suspeita, com fonoaudiologia, psicologia, terapia ocupacional e psicomotricidade no mesmo plano individualizado. No particular, não é preciso ter laudo para começar. Pela GEAP, atendemos a criança com TEA que já tem laudo. O laudo de TEA é feito na consulta particular com o neuropediatra.'
+        resposta: 'Sim. Atendemos crianças com TEA ou com suspeita, com fonoaudiologia, psicologia, terapia ocupacional e psicomotricidade no mesmo plano individualizado. No particular, não é preciso ter laudo para começar. Pela GEAP e pelo IPASGO, atendemos a criança com TEA que já tem laudo. O laudo de TEA é feito na consulta particular com o neuropediatra.'
     },
     {
         pergunta: 'Com que idade devo levar meu filho ao fonoaudiólogo?',

@@ -1220,6 +1220,14 @@ export const schemaFAQIpasgoAnapolis = {
                 "@type": "Answer",
                 "text": "Fonoaudiologia infantil, psicologia, terapia ocupacional e fisioterapia. A consulta com neuropediatra é somente particular. Consulte disponibilidade para a necessidade específica do seu filho pelo WhatsApp."
             }
+        },
+        {
+            "@type": "Question",
+            "name": "O IPASGO cobre terapia para criança com autismo (TEA)?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim, para a criança que já tem laudo de TEA. Pelo IPASGO, as terapias de autismo (fonoaudiologia, psicologia e terapia ocupacional) são feitas com o laudo em mãos. Se seu filho ainda não tem laudo, o diagnóstico é feito na consulta particular com o neuropediatra da clínica."
+            }
         }
     ]
 };

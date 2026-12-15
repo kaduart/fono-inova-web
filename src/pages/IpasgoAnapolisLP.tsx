@@ -164,7 +164,7 @@ const IpasgoAnapolisLP = () => {
 
               {/* Parágrafo */}
               <p className="text-lg text-slate-600 leading-relaxed max-w-xl">
-                Somos credenciados ao <strong className="text-slate-900">convênio IPASGO</strong> e atendemos com <strong>fonoaudiologia</strong>, <strong>psicologia infantil</strong>, <strong>terapia ocupacional</strong> e <strong>fisioterapia</strong>. Atendimento acolhedor, explicação clara e orientação prática em cada etapa.
+                Somos credenciados ao <strong className="text-slate-900">convênio IPASGO</strong> e atendemos com <strong>fonoaudiologia</strong>, <strong>psicologia infantil</strong>, <strong>terapia ocupacional</strong> e <strong>fisioterapia</strong>. Para autismo (TEA), o atendimento pelo IPASGO é feito com laudo. Atendimento acolhedor, explicação clara e orientação prática em cada etapa.
               </p>
 
               {/* Benefícios rápidos */}
